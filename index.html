@@ -39,7 +39,6 @@
             overflow-x: hidden;
         }
 
-        /* Distinctive heading font with warmth */
         h1, h2, h3, h4, h5, h6 {
             font-family: 'Garamond', 'Georgia', serif;
             font-weight: 500;
@@ -102,9 +101,7 @@
             position: relative;
         }
 
-        .nav-links a:hover {
-            color: var(--fire-glow);
-        }
+        .nav-links a:hover { color: var(--fire-glow); }
 
         .nav-links a.active::after {
             content: '';
@@ -122,9 +119,7 @@
             opacity: 0.6;
         }
 
-        .nav-links a.disabled:hover {
-            color: var(--text-medium);
-        }
+        .nav-links a.disabled:hover { color: var(--text-medium); }
 
         .mobile-menu-btn {
             display: none;
@@ -158,46 +153,15 @@
             object-fit: cover;
         }
 
-        .hero-video-placeholder {
+        .hero-video-fallback {
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
+            top: 0; left: 0; right: 0; bottom: 0;
             background: linear-gradient(135deg, var(--forest-mid) 0%, var(--forest-deep) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .hero-video-placeholder::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image: 
-                radial-gradient(circle at 20% 50%, rgba(212, 165, 116, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(224, 122, 95, 0.12) 0%, transparent 50%);
-            opacity: 0.6;
-        }
-
-        .hero-video-placeholder .placeholder-text {
-            position: relative;
-            color: var(--cream);
-            font-size: 1.2rem;
-            text-align: center;
-            font-weight: 300;
-            letter-spacing: 0.05em;
         }
 
         .hero-overlay {
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
+            top: 0; left: 0; right: 0; bottom: 0;
             background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.3) 100%);
         }
 
@@ -246,19 +210,10 @@
         }
 
         /* Section Base Styles */
-        section {
-            padding: 6rem 3rem;
-        }
+        section { padding: 6rem 3rem; }
 
-        .section-narrow {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .section-wide {
-            max-width: 1400px;
-            margin: 0 auto;
-        }
+        .section-narrow { max-width: 900px; margin: 0 auto; }
+        .section-wide { max-width: 1400px; margin: 0 auto; }
 
         .section-header {
             text-align: center;
@@ -305,9 +260,7 @@
         }
 
         /* Product Section Styles */
-        .product-section {
-            margin-bottom: 8rem;
-        }
+        .product-section { margin-bottom: 8rem; }
 
         .product-hero {
             display: grid;
@@ -331,20 +284,7 @@
             transition: transform 0.6s ease;
         }
 
-        .product-image:hover img {
-            transform: scale(1.05);
-        }
-
-        .product-image-placeholder {
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, var(--cedar-light) 0%, var(--cedar-dark) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--cream);
-            font-size: 1.1rem;
-        }
+        .product-image:hover img { transform: scale(1.05); }
 
         .product-content h3 {
             font-size: 3rem;
@@ -443,21 +383,21 @@
 
         .model-image {
             aspect-ratio: 16/10;
-            background: linear-gradient(135deg, var(--cedar-light) 0%, var(--cedar-dark) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--cream);
+            overflow: hidden;
         }
 
-        .model-content {
-            padding: 2rem;
+        .model-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
         }
 
-        .model-content h4 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
+        .model-card:hover .model-image img { transform: scale(1.05); }
+
+        .model-content { padding: 2rem; }
+
+        .model-content h4 { font-size: 1.5rem; margin-bottom: 0.5rem; }
 
         .model-size {
             color: var(--fire-glow);
@@ -480,9 +420,7 @@
         }
 
         .spa-solutions .section-header h2,
-        .spa-solutions .section-header p {
-            color: white;
-        }
+        .spa-solutions .section-header p { color: white; }
 
         .spa-features-grid {
             display: grid;
@@ -491,9 +429,7 @@
             margin-top: 4rem;
         }
 
-        .spa-feature {
-            text-align: center;
-        }
+        .spa-feature { text-align: center; }
 
         .spa-feature-icon {
             width: 80px;
@@ -529,20 +465,18 @@
             max-width: 1000px;
             margin: 0 auto;
             aspect-ratio: 16/9;
-            background: linear-gradient(135deg, var(--cedar-light) 0%, var(--cedar-dark) 100%);
             border-radius: 8px;
             overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--cream);
-            font-size: 1.1rem;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
         }
 
         /* Testimonials */
-        .testimonials {
-            padding: 6rem 3rem;
-        }
+        .testimonials { padding: 6rem 3rem; }
 
         .testimonials-grid {
             display: grid;
@@ -556,7 +490,6 @@
             padding: 2.5rem;
             border-radius: 8px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-            position: relative;
         }
 
         .testimonial-stars {
@@ -596,9 +529,7 @@
             box-shadow: 0 4px 30px rgba(0,0,0,0.08);
         }
 
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
+        .form-group { margin-bottom: 1.5rem; }
 
         .form-group label {
             display: block;
@@ -665,9 +596,7 @@
             border-top: 1px solid rgba(45, 80, 22, 0.1);
         }
 
-        .contact-item {
-            text-align: center;
-        }
+        .contact-item { text-align: center; }
 
         .contact-item strong {
             display: block;
@@ -681,9 +610,7 @@
             text-decoration: none;
         }
 
-        .contact-item a:hover {
-            text-decoration: underline;
-        }
+        .contact-item a:hover { text-decoration: underline; }
 
         /* Footer */
         footer {
@@ -701,10 +628,7 @@
             margin-bottom: 3rem;
         }
 
-        .footer-logo {
-            height: 40px;
-            margin-bottom: 1rem;
-        }
+        .footer-logo { height: 40px; margin-bottom: 1rem; }
 
         .footer-about p {
             color: rgba(255, 255, 255, 0.8);
@@ -718,13 +642,9 @@
             font-size: 1.1rem;
         }
 
-        .footer-links {
-            list-style: none;
-        }
+        .footer-links { list-style: none; }
 
-        .footer-links li {
-            margin-bottom: 0.8rem;
-        }
+        .footer-links li { margin-bottom: 0.8rem; }
 
         .footer-links a {
             color: rgba(255, 255, 255, 0.8);
@@ -732,9 +652,7 @@
             transition: color 0.3s ease;
         }
 
-        .footer-links a:hover {
-            color: var(--fire-bright);
-        }
+        .footer-links a:hover { color: var(--fire-bright); }
 
         .footer-bottom {
             max-width: 1400px;
@@ -746,100 +664,73 @@
             font-size: 0.9rem;
         }
 
-        /* Responsive Design */
+        /* Responsive */
         @media (max-width: 1024px) {
-            .nav-container {
-                padding: 1rem 2rem;
-            }
-
-            .nav-links {
-                gap: 1.5rem;
-            }
-
-            .product-hero {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
-            .models-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr 1fr;
-                gap: 2rem;
-            }
+            .nav-container { padding: 1rem 2rem; }
+            .nav-links { gap: 1.5rem; }
+            .product-hero { grid-template-columns: 1fr; gap: 3rem; }
+            .models-grid { grid-template-columns: 1fr; }
+            .footer-content { grid-template-columns: 1fr 1fr; gap: 2rem; }
         }
 
         @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-            }
-
-            .mobile-menu-btn {
-                display: block;
-            }
-
-            .hero-tagline {
-                font-size: 2.5rem;
-            }
-
-            .hero-subtext {
-                font-size: 1.1rem;
-            }
-
-            section {
-                padding: 4rem 1.5rem;
-            }
-
-            .section-header h2 {
-                font-size: 2.5rem;
-            }
-
-            .product-content h3 {
-                font-size: 2rem;
-            }
-
-            .form-row {
-                grid-template-columns: 1fr;
-            }
-
-            .contact-info {
-                flex-direction: column;
-                gap: 2rem;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-            }
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+            .hero-tagline { font-size: 2.5rem; }
+            .hero-subtext { font-size: 1.1rem; }
+            section { padding: 4rem 1.5rem; }
+            .section-header h2 { font-size: 2.5rem; }
+            .product-content h3 { font-size: 2rem; }
+            .form-row { grid-template-columns: 1fr; }
+            .contact-info { flex-direction: column; gap: 2rem; }
+            .footer-content { grid-template-columns: 1fr; }
         }
 
-        /* Utility Classes */
-        .text-center {
-            text-align: center;
-        }
-
-        .mt-4 {
-            margin-top: 3rem;
-        }
-
-        .mb-4 {
-            margin-bottom: 3rem;
-        }
+        .text-center { text-align: center; }
+        .mt-4 { margin-top: 3rem; }
+        .mb-4 { margin-bottom: 3rem; }
     </style>
 </head>
 <body>
+
+    <!--
+    ============================================================
+    CLOUDINARY & MEDIA URLs — Fill these in before deploying
+    ============================================================
+    Find all 7 spots marked with TODO below.
+
+    IMAGES (replace src="YOUR_CLOUDINARY_URL_HERE"):
+      TODO-1  The Outpost hero image
+      TODO-2  The Compact (8x6) model card
+      TODO-3  The Classic (8x8) model card
+      TODO-4  The Grand (12x8) model card
+      TODO-5  Prefabricated Saunas hero image
+
+    VIDEO (replace src="YOUR_CLOUDINARY_VIDEO_URL_HERE"):
+      TODO-6  Hero background looping video (MP4)
+
+    YOUTUBE (replace YOUR_YOUTUBE_VIDEO_ID):
+      TODO-7  "See Our Craft in Action" embed
+              Format: https://www.youtube.com/embed/VIDEO_ID
+              e.g.  https://www.youtube.com/embed/dQw4w9WgXcQ
+
+    Cloudinary image URL format example:
+      https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/v1234567890/your-image-name.jpg
+
+    Tip: Add transformation params for performance, e.g.:
+      .../image/upload/w_1200,q_auto,f_auto/your-image.jpg
+    ============================================================
+    -->
 
     <!-- Navigation -->
     <nav id="mainNav">
         <div class="nav-container">
             <div class="logo-container">
-                <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595.5 842.25">
-                    <circle cx="297.638" cy="471.973" r="68.983" fill="#0a4776"/>
-                    <path d="M284.402 430.951c3.196-4.323 7.772-5.19 13.136-2.49 3.571 1.798 5.89-.423 3.225-3.088-.992-.992-3.373-1.195-14.004-1.195-7.045 0-13.35.208-14.011.461-1.748.671-1.475 1.587.632 2.116 1.01.253 2.92 1.83 4.246 3.504 2.896 3.656 4.466 3.816 6.776.692z" fill="#fff"/>
-                    <path d="M292.063 455.161c7.929-6.014 9.261-6.207 14.452-2.095 3.499 2.772 5.272 2.871 7.571.424.962-1.024 2.818-2.076 4.124-2.338 4.381-.879 5.037-1.219 5.037-2.614 0-.763-.541-1.596-1.203-1.849-1.453-.558-44.417-.627-44.417-.071 0 .214.292.984.649 1.71.357.726 1.279 2.628 2.049 4.225 1.459 3.024 4.147 4.996 6.883 5.048.878.018 3.062-1.081 4.855-2.44z" fill="#fff"/>
-                    <path d="M297.638 190.462h.028V29.518h-.028z" fill="#0a4776"/>
-                </svg>
+                <img
+                    class="logo-svg"
+                    src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771433118/Little_Sauna_Co_Sand_Logo_2026_zwfs9c.svg"
+                    alt="The Little Sauna Company"
+                />
             </div>
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
@@ -853,11 +744,18 @@
         </div>
     </nav>
 
-    <!-- Hero Video Section -->
+    <!-- ============================================================
+         TODO-6: Hero Background Video
+         Replace src below with your Cloudinary MP4 video URL.
+         The <source> tag also has a webm fallback slot if you have one.
+         ============================================================ -->
     <section id="home" class="hero-video">
-        <div class="hero-video-placeholder">
-            <span class="placeholder-text">[ 15 Second Looping Video - To Be Added ]</span>
-        </div>
+        <div class="hero-video-fallback"></div>
+        <video autoplay muted loop playsinline>
+            <source src="https://res.cloudinary.com/dfluvwwug/video/upload/v1771436469/Sauna_Install_Final_Wide_qouqpk.mp4" type="video/mp4">
+            <!-- Optional WebM version for better browser support:
+            <source src="YOUR_CLOUDINARY_WEBM_URL_HERE" type="video/webm"> -->
+        </video>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1 class="hero-tagline">Step into Wellness</h1>
@@ -879,11 +777,20 @@
     <section id="outpost" class="product-section">
         <div class="section-wide">
             <div class="product-hero">
+
+                <!-- ============================================================
+                     TODO-1: The Outpost Hero Image
+                     Replace src with your Cloudinary URL.
+                     Recommended: w_1200,q_auto,f_auto transformations
+                     ============================================================ -->
                 <div class="product-image">
-                    <div class="product-image-placeholder">
-                        [ The Outpost Hero Image ]
-                    </div>
+                    <img
+                        src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771348881/IMG_4851_1_gjyds3.jpg"
+                        alt="The Outpost — super-insulated custom sauna exterior"
+                        loading="lazy"
+                    />
                 </div>
+
                 <div class="product-content">
                     <p class="product-subtitle">Premium Line</p>
                     <h3>The Outpost</h3>
@@ -904,9 +811,17 @@
 
             <!-- The Outpost Models -->
             <div class="models-grid">
+
+                <!-- ============================================================
+                     TODO-2: The Compact (8x6) Model Image
+                     ============================================================ -->
                 <div class="model-card">
                     <div class="model-image">
-                        [ 8x6 Model Image ]
+                        <img
+                            src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771427520/Compact_OutPost_xv4adw.png"
+                            alt="The Compact — 8 by 6 foot Outpost sauna"
+                            loading="lazy"
+                        />
                     </div>
                     <div class="model-content">
                         <h4>The Compact</h4>
@@ -914,9 +829,17 @@
                         <p>Perfect for intimate spaces and couples. All the warmth and quality of The Outpost in a space-efficient design.</p>
                     </div>
                 </div>
+
+                <!-- ============================================================
+                     TODO-3: The Classic (8x8) Model Image
+                     ============================================================ -->
                 <div class="model-card">
                     <div class="model-image">
-                        [ 8x8 Model Image ]
+                        <img
+                            src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771427527/Classic_Outpost_xbxquy.png"
+                            alt="The Classic — 8 by 8 foot Outpost sauna"
+                            loading="lazy"
+                        />
                     </div>
                     <div class="model-content">
                         <h4>The Classic</h4>
@@ -924,9 +847,17 @@
                         <p>Our most popular model. Spacious enough for family and friends while maintaining an intimate atmosphere.</p>
                     </div>
                 </div>
+
+                <!-- ============================================================
+                     TODO-4: The Grand (12x8) Model Image
+                     ============================================================ -->
                 <div class="model-card">
                     <div class="model-image">
-                        [ 12x8 Model Image ]
+                        <img
+                            src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771427523/Grand_Outpost_nfmyab.png"
+                            alt="The Grand — 12 by 8 foot Outpost sauna with changeroom"
+                            loading="lazy"
+                        />
                     </div>
                     <div class="model-content">
                         <h4>The Grand</h4>
@@ -934,6 +865,7 @@
                         <p>The ultimate sauna experience. We've taken the classic sauna and added a generous changeroom for your comfort and convenience.</p>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -958,11 +890,18 @@
                     </ul>
                     <a href="#contact" class="cta-button">Explore Options</a>
                 </div>
+
+                <!-- ============================================================
+                     TODO-5: Prefabricated Saunas Hero Image
+                     ============================================================ -->
                 <div class="product-image">
-                    <div class="product-image-placeholder">
-                        [ Prefab Sauna Image ]
-                    </div>
+                    <img
+                        src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771347995/PureCubeHudsonClear__Web-1_jcoznz.jpg"
+                        alt="Prefabricated outdoor sauna ready for installation"
+                        loading="lazy"
+                    />
                 </div>
+
             </div>
         </div>
     </section>
@@ -975,7 +914,6 @@
                 <div class="divider"></div>
                 <p>Transform your outdoor space into a complete wellness retreat. We design and build integrated spa environments that combine saunas, cold plunge therapy, showers, and beautiful outdoor living spaces.</p>
             </div>
-
             <div class="spa-features-grid">
                 <div class="spa-feature">
                     <div class="spa-feature-icon">🏗️</div>
@@ -1008,7 +946,6 @@
                     <p>Comfortable gathering spaces to relax before and after</p>
                 </div>
             </div>
-
             <div class="text-center mt-4">
                 <a href="#contact" class="cta-button">Design Your Retreat</a>
             </div>
@@ -1016,6 +953,11 @@
     </section>
 
     <!-- Video Section -->
+    <!-- ============================================================
+         TODO-7: YouTube Embed
+         Replace YOUR_YOUTUBE_VIDEO_ID with the ID from your video URL.
+         Example: https://youtu.be/dQw4w9WgXcQ → ID is dQw4w9WgXcQ
+         ============================================================ -->
     <section class="video-section">
         <div class="section-wide">
             <div class="section-header">
@@ -1023,7 +965,12 @@
                 <div class="divider"></div>
             </div>
             <div class="video-container">
-                [ YouTube Video Embed - To Be Added ]
+                <iframe
+                    src="https://www.youtube.com/embed/TBm8Myoa5ZA"
+                    title="The Little Sauna Company — See Our Craft in Action"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                ></iframe>
             </div>
         </div>
     </section>
@@ -1092,7 +1039,6 @@
                 <div class="divider"></div>
                 <p>Start your wellness journey today</p>
             </div>
-
             <form class="contact-form" id="contactForm">
                 <div class="form-row">
                     <div class="form-group">
@@ -1104,7 +1050,6 @@
                         <input type="text" id="lastName" name="lastName" required>
                     </div>
                 </div>
-
                 <div class="form-row">
                     <div class="form-group">
                         <label for="email">Email *</label>
@@ -1115,12 +1060,10 @@
                         <input type="tel" id="phone" name="phone" required>
                     </div>
                 </div>
-
                 <div class="form-group">
                     <label for="location">Where are you located? *</label>
                     <input type="text" id="location" name="location" required>
                 </div>
-
                 <div class="form-group">
                     <label for="interest">I'm interested in: *</label>
                     <select id="interest" name="interest" required>
@@ -1131,14 +1074,11 @@
                         <option value="other">Other / Not Sure</option>
                     </select>
                 </div>
-
                 <div class="form-group">
                     <label for="message">Tell us about your project *</label>
                     <textarea id="message" name="message" required></textarea>
                 </div>
-
                 <button type="submit" class="submit-btn">Send Message</button>
-
                 <div class="contact-info">
                     <div class="contact-item">
                         <strong>Phone</strong>
@@ -1146,7 +1086,7 @@
                     </div>
                     <div class="contact-item">
                         <strong>Email</strong>
-                        <a href="/cdn-cgi/l/email-protection#bcd5d2dad3fcd0d5c8c8d0d9cfddc9d2dddfd3d1ccddd2c592dfdd"><span class="__cf_email__" data-cfemail="deb7b0b8b19eb2b7aaaab2bbadbfabb0bfbdb1b3aebfb0a7f0bdbf">[email&#160;protected]</span></a>
+                        <a href="mailto:hello@thelittlesaunacompany.ca">hello@thelittlesaunacompany.ca</a>
                     </div>
                     <div class="contact-item">
                         <strong>Location</strong>
@@ -1161,13 +1101,13 @@
     <footer>
         <div class="footer-content">
             <div class="footer-about">
-                <svg class="footer-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595.5 200">
-                    <circle cx="100" cy="100" r="68.983" fill="#fff"/>
-                    <path d="M86.764 58.951c3.196-4.323 7.772-5.19 13.136-2.49 3.571 1.798 5.89-.423 3.225-3.088-.992-.992-3.373-1.195-14.004-1.195-7.045 0-13.35.208-14.011.461-1.748.671-1.475 1.587.632 2.116 1.01.253 2.92 1.83 4.246 3.504 2.896 3.656 4.466 3.816 6.776.692z" fill="#0a4776"/>
-                </svg>
+                <img
+                    class="footer-logo"
+                    src="https://res.cloudinary.com/dfluvwwug/image/upload/v1771433118/Little_Sauna_Co_Sand_Logo_2026_zwfs9c.svg"
+                    alt="The Little Sauna Company"
+                />
                 <p>Creating backyard wellness sanctuaries across Peterborough and the Kawartha Lakes. Expert craftsmanship meets sauna passion.</p>
             </div>
-
             <div class="footer-section">
                 <h4>Services</h4>
                 <ul class="footer-links">
@@ -1176,7 +1116,6 @@
                     <li><a href="#">Complete Spa Solutions</a></li>
                 </ul>
             </div>
-
             <div class="footer-section">
                 <h4>Company</h4>
                 <ul class="footer-links">
@@ -1185,35 +1124,29 @@
                     <li><a href="#">Privacy Policy</a></li>
                 </ul>
             </div>
-
             <div class="footer-section">
                 <h4>Connect</h4>
                 <ul class="footer-links">
                     <li>17 Indacom Dr</li>
                     <li>Lakefield, ON K0L 2H0</li>
                     <li><a href="tel:705-874-1040">705-874-1040</a></li>
-                    <li><a href="/cdn-cgi/l/email-protection#e980878f86a985809d9d858c9a889c87888a868499888790c78a88"><span class="__cf_email__" data-cfemail="acc5c2cac3ecc0c5d8d8c0c9dfcdd9c2cdcfc3c1dccdc2d582cfcd">[email&#160;protected]</span></a></li>
+                    <li><a href="mailto:hello@thelittlesaunacompany.ca">hello@thelittlesaunacompany.ca</a></li>
                 </ul>
             </div>
         </div>
-
         <div class="footer-bottom">
             <p>&copy; 2026 The Little Sauna Company. All rights reserved.</p>
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         // Scroll navigation effect
         const nav = document.getElementById('mainNav');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                nav.classList.add('scrolled');
-            } else {
-                nav.classList.remove('scrolled');
-            }
+            nav.classList.toggle('scrolled', window.scrollY > 50);
         });
 
-        // Smooth scrolling for anchor links
+        // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 const href = this.getAttribute('href');
@@ -1221,6 +1154,19 @@
                     e.preventDefault();
                     const target = document.querySelector(href);
                     if (target) {
-                        target.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 's
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            });
+        });
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We\'ll be in touch soon.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
